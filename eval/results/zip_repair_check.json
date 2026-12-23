@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-11-11T03:57:15+00:00",
+  "archive": "~/deepshield/data/raw/synthbuster/synthbuster.zip",
+  "members": 9007,
+  "corrupt_members": 0,
+  "corrupt_examples": [],
+  "repaired": false,
+  "seconds": 66.68007489600004
+}

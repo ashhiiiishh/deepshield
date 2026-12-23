@@ -1,0 +1,212 @@
+{
+  "timestamp": "2026-11-10T20:02:03+00:00",
+  "variant": "nativecrop",
+  "ok": true,
+  "total_rows": 37800,
+  "checks": [
+    {
+      "name": "sha256_split_disjoint",
+      "ok": true,
+      "unique_hashes": 37798,
+      "violations": {},
+      "violation_count": 0
+    },
+    {
+      "name": "processed_path_split_disjoint",
+      "ok": true,
+      "violations": {},
+      "violation_count": 0
+    },
+    {
+      "name": "generator_policy",
+      "ok": true,
+      "benchmark_generators": {
+        "adm": [
+          "test_benchmark",
+          "train",
+          "val"
+        ],
+        "biggan": [
+          "test_benchmark",
+          "train",
+          "val"
+        ],
+        "glide": [
+          "test_benchmark",
+          "train",
+          "val"
+        ],
+        "midjourney": [
+          "test_benchmark",
+          "train",
+          "val"
+        ],
+        "real": [
+          "test_benchmark",
+          "train",
+          "val"
+        ],
+        "stable_diffusion_1_5": [
+          "test_benchmark",
+          "train",
+          "val"
+        ],
+        "vqdm": [
+          "test_benchmark",
+          "train",
+          "val"
+        ],
+        "wukong": [
+          "test_benchmark",
+          "train",
+          "val"
+        ]
+      },
+      "external_generators": {
+        "dalle_2": [
+          "unseen"
+        ],
+        "dalle_3": [
+          "unseen"
+        ],
+        "firefly": [
+          "unseen"
+        ],
+        "flux_1_dev": [
+          "unseen"
+        ],
+        "flux_1_schnell": [
+          "unseen"
+        ],
+        "glide": [
+          "overlapping-exact"
+        ],
+        "imagen_3": [
+          "unseen"
+        ],
+        "midjourney": [
+          "overlapping-exact"
+        ],
+        "real": [
+          "overlapping-exact"
+        ],
+        "stable_diffusion_1_3": [
+          "overlapping-family"
+        ],
+        "stable_diffusion_1_4": [
+          "overlapping-family"
+        ],
+        "stable_diffusion_2": [
+          "overlapping-family"
+        ],
+        "stable_diffusion_3": [
+          "overlapping-family"
+        ],
+        "stable_diffusion_xl": [
+          "overlapping-family"
+        ]
+      },
+      "shared_generators": {
+        "glide": [
+          "overlapping-exact"
+        ],
+        "midjourney": [
+          "overlapping-exact"
+        ],
+        "real": [
+          "overlapping-exact"
+        ]
+      },
+      "unseen_external_generators": [
+        "dalle_2",
+        "dalle_3",
+        "firefly",
+        "flux_1_dev",
+        "flux_1_schnell",
+        "imagen_3",
+        "stable_diffusion_1_3",
+        "stable_diffusion_1_4",
+        "stable_diffusion_2",
+        "stable_diffusion_3",
+        "stable_diffusion_xl"
+      ],
+      "note": "Shared generators are not leakage (no shared images) but must be reported as overlapping and excluded from unseen-generator headline numbers."
+    },
+    {
+      "name": "external_isolation",
+      "ok": true,
+      "external_rows_outside_external_split": [],
+      "tuning_on_non_validation": []
+    },
+    {
+      "name": "class_balance",
+      "ok": true,
+      "per_split": {
+        "external_test": {
+          "fake": 2600,
+          "real": 200
+        },
+        "test_benchmark": {
+          "fake": 2723,
+          "real": 2630
+        },
+        "train": {
+          "fake": 12222,
+          "real": 12285
+        },
+        "val": {
+          "fake": 2555,
+          "real": 2585
+        }
+      },
+      "generators_per_split": {
+        "external_test": [
+          "dalle_2",
+          "dalle_3",
+          "firefly",
+          "flux_1_dev",
+          "flux_1_schnell",
+          "glide",
+          "imagen_3",
+          "midjourney",
+          "real",
+          "stable_diffusion_1_3",
+          "stable_diffusion_1_4",
+          "stable_diffusion_2",
+          "stable_diffusion_3",
+          "stable_diffusion_xl"
+        ],
+        "test_benchmark": [
+          "adm",
+          "biggan",
+          "glide",
+          "midjourney",
+          "real",
+          "stable_diffusion_1_5",
+          "vqdm",
+          "wukong"
+        ],
+        "train": [
+          "adm",
+          "biggan",
+          "glide",
+          "midjourney",
+          "real",
+          "stable_diffusion_1_5",
+          "vqdm",
+          "wukong"
+        ],
+        "val": [
+          "adm",
+          "biggan",
+          "glide",
+          "midjourney",
+          "real",
+          "stable_diffusion_1_5",
+          "vqdm",
+          "wukong"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-11-10T20:02:22+00:00",
+  "variant": "nativecrop",
+  "ok": false,
+  "probes": [
+    {
+      "name": "format_only",
+      "n_train": 24507,
+      "auc_val": 0.8354468615034047,
+      "auc_test_benchmark": 0.8369738699628151,
+      "max_abs_deviation_from_chance": 0.3369738699628151,
+      "tolerance": 0.1,
+      "near_chance": false,
+      "ok": false
+    },
+    {
+      "name": "geometry_only",
+      "n_train": 24507,
+      "auc_val": 0.9739781291282311,
+      "auc_test_benchmark": 0.9784415673274696,
+      "max_abs_deviation_from_chance": 0.47844156732746956,
+      "tolerance": 0.1,
+      "near_chance": false,
+      "ok": false
+    }
+  ],
+  "interpretation": "A near-chance format-only and geometry-only probe means the reported model accuracy cannot come from container or shape cues."
+}

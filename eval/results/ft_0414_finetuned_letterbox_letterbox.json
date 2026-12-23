@@ -1,0 +1,443 @@
+{
+  "run_id": "ft_0414",
+  "timestamp": "2026-11-10T22:44:42+00:00",
+  "model": "finetuned_letterbox",
+  "variant": "letterbox",
+  "device": "cuda",
+  "threshold": 0.5156,
+  "tuned_on": "val",
+  "splits": {
+    "val": {
+      "n_samples": 5140,
+      "n_fake": 2555,
+      "n_real": 2585,
+      "single_class": false,
+      "threshold": 0.5156,
+      "accuracy": 0.9640077821011673,
+      "precision": 0.9464958553127355,
+      "recall": 0.9831702544031311,
+      "f1": 0.9644845459781147,
+      "fpr": 0.05493230174081238,
+      "confusion_matrix": {
+        "tn": 2443,
+        "fp": 142,
+        "fn": 43,
+        "tp": 2512
+      },
+      "mean_fake_score": 0.4951850579821351,
+      "roc_auc": 0.9876651008565901,
+      "processing_ms": 6084.705381999811,
+      "images_per_second": 844.7409820704709,
+      "per_generator": {
+        "adm": {
+          "n_samples": 372,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": 0.956989247311828,
+          "mean_fake_score": 0.8615140455239202,
+          "accuracy": 0.956989247311828,
+          "single_class": true
+        },
+        "biggan": {
+          "n_samples": 340,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": 0.9911764705882353,
+          "mean_fake_score": 0.9635962971869637,
+          "accuracy": 0.9911764705882353,
+          "single_class": true
+        },
+        "glide": {
+          "n_samples": 386,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": 0.9870466321243523,
+          "mean_fake_score": 0.9524623399860964,
+          "accuracy": 0.9870466321243523,
+          "single_class": true
+        },
+        "midjourney": {
+          "n_samples": 360,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": 0.9805555555555555,
+          "mean_fake_score": 0.9241628781944099,
+          "accuracy": 0.9805555555555555,
+          "single_class": true
+        },
+        "real": {
+          "n_samples": 2585,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": null,
+          "mean_fake_score": 0.06245833408064315,
+          "accuracy": 0.9450676982591876,
+          "single_class": true
+        },
+        "stable_diffusion_1_5": {
+          "n_samples": 373,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": 0.9892761394101877,
+          "mean_fake_score": 0.9531494999858713,
+          "accuracy": 0.9892761394101877,
+          "single_class": true
+        },
+        "vqdm": {
+          "n_samples": 371,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": 0.9946091644204852,
+          "mean_fake_score": 0.9422655679948246,
+          "accuracy": 0.9946091644204852,
+          "single_class": true
+        },
+        "wukong": {
+          "n_samples": 353,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": 0.9830028328611898,
+          "mean_fake_score": 0.9355128890816281,
+          "accuracy": 0.9830028328611898,
+          "single_class": true
+        }
+      },
+      "datasets": [
+        "tiny-genimage-hf"
+      ],
+      "roles": [
+        "benchmark"
+      ],
+      "label_counts": {
+        "fake": 2555,
+        "real": 2585
+      }
+    },
+    "test_benchmark": {
+      "n_samples": 5353,
+      "n_fake": 2723,
+      "n_real": 2630,
+      "single_class": false,
+      "threshold": 0.5156,
+      "accuracy": 0.9654399402204371,
+      "precision": 0.9561466570812365,
+      "recall": 0.9768637532133676,
+      "f1": 0.966394187102634,
+      "fpr": 0.04638783269961977,
+      "confusion_matrix": {
+        "tn": 2508,
+        "fp": 122,
+        "fn": 63,
+        "tp": 2660
+      },
+      "mean_fake_score": 0.49866781231912477,
+      "roc_auc": 0.9901366894319478,
+      "processing_ms": 9723.924312002055,
+      "images_per_second": 550.4979088939323,
+      "per_generator": {
+        "adm": {
+          "n_samples": 383,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": 0.9530026109660574,
+          "mean_fake_score": 0.8738711591805125,
+          "accuracy": 0.9530026109660574,
+          "single_class": true
+        },
+        "biggan": {
+          "n_samples": 397,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": 0.9848866498740554,
+          "mean_fake_score": 0.9561574071908477,
+          "accuracy": 0.9848866498740554,
+          "single_class": true
+        },
+        "glide": {
+          "n_samples": 399,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": 0.9824561403508771,
+          "mean_fake_score": 0.9444158095017398,
+          "accuracy": 0.9824561403508771,
+          "single_class": true
+        },
+        "midjourney": {
+          "n_samples": 391,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": 0.9411764705882353,
+          "mean_fake_score": 0.8962718211900433,
+          "accuracy": 0.9411764705882353,
+          "single_class": true
+        },
+        "real": {
+          "n_samples": 2630,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": null,
+          "mean_fake_score": 0.05315225661374128,
+          "accuracy": 0.9536121673003802,
+          "single_class": true
+        },
+        "stable_diffusion_1_5": {
+          "n_samples": 385,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": 1.0,
+          "mean_fake_score": 0.9544084683641211,
+          "accuracy": 1.0,
+          "single_class": true
+        },
+        "vqdm": {
+          "n_samples": 372,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": 0.9838709677419355,
+          "mean_fake_score": 0.929065173511864,
+          "accuracy": 0.9838709677419355,
+          "single_class": true
+        },
+        "wukong": {
+          "n_samples": 396,
+          "overlap_class": "",
+          "slice": "benchmark",
+          "fake_recall": 0.9924242424242424,
+          "mean_fake_score": 0.9468876891063921,
+          "accuracy": 0.9924242424242424,
+          "single_class": true
+        }
+      },
+      "datasets": [
+        "tiny-genimage-hf"
+      ],
+      "roles": [
+        "benchmark"
+      ],
+      "label_counts": {
+        "fake": 2723,
+        "real": 2630
+      }
+    },
+    "external_test": {
+      "n_samples": 2800,
+      "n_fake": 2600,
+      "n_real": 200,
+      "single_class": false,
+      "threshold": 0.5156,
+      "accuracy": 0.45107142857142857,
+      "precision": 1.0,
+      "recall": 0.40884615384615386,
+      "f1": 0.5803985803985804,
+      "fpr": 0.0,
+      "confusion_matrix": {
+        "tn": 200,
+        "fp": 0,
+        "fn": 1537,
+        "tp": 1063
+      },
+      "mean_fake_score": 0.3724602741923415,
+      "roc_auc": 0.7607365384615384,
+      "processing_ms": 6016.64341400101,
+      "images_per_second": 465.37575976071133,
+      "per_generator": {
+        "dalle_2": {
+          "n_samples": 200,
+          "overlap_class": "unseen",
+          "slice": "synthbuster",
+          "fake_recall": 0.98,
+          "mean_fake_score": 0.9397839946299791,
+          "accuracy": 0.98,
+          "single_class": true
+        },
+        "dalle_3": {
+          "n_samples": 200,
+          "overlap_class": "unseen",
+          "slice": "synthbuster",
+          "fake_recall": 0.835,
+          "mean_fake_score": 0.802210651749692,
+          "accuracy": 0.835,
+          "single_class": true
+        },
+        "firefly": {
+          "n_samples": 200,
+          "overlap_class": "unseen",
+          "slice": "synthbuster",
+          "fake_recall": 0.325,
+          "mean_fake_score": 0.3435945462962701,
+          "accuracy": 0.325,
+          "single_class": true
+        },
+        "flux_1_dev": {
+          "n_samples": 200,
+          "overlap_class": "unseen",
+          "slice": "bonus",
+          "fake_recall": 0.0,
+          "mean_fake_score": 0.002348647306870637,
+          "accuracy": 0.0,
+          "single_class": true
+        },
+        "flux_1_schnell": {
+          "n_samples": 200,
+          "overlap_class": "unseen",
+          "slice": "bonus",
+          "fake_recall": 0.0,
+          "mean_fake_score": 0.0008294806858389461,
+          "accuracy": 0.0,
+          "single_class": true
+        },
+        "glide": {
+          "n_samples": 200,
+          "overlap_class": "overlapping-exact",
+          "slice": "synthbuster",
+          "fake_recall": 0.985,
+          "mean_fake_score": 0.962208370808512,
+          "accuracy": 0.985,
+          "single_class": true
+        },
+        "imagen_3": {
+          "n_samples": 200,
+          "overlap_class": "unseen",
+          "slice": "bonus",
+          "fake_recall": 0.0,
+          "mean_fake_score": 0.008574945527181868,
+          "accuracy": 0.0,
+          "single_class": true
+        },
+        "midjourney": {
+          "n_samples": 200,
+          "overlap_class": "overlapping-exact",
+          "slice": "synthbuster",
+          "fake_recall": 0.0,
+          "mean_fake_score": 0.0031267423688280437,
+          "accuracy": 0.0,
+          "single_class": true
+        },
+        "real": {
+          "n_samples": 200,
+          "overlap_class": "overlapping-exact",
+          "slice": "real",
+          "fake_recall": null,
+          "mean_fake_score": 0.0014510555581188534,
+          "accuracy": 1.0,
+          "single_class": true
+        },
+        "stable_diffusion_1_3": {
+          "n_samples": 200,
+          "overlap_class": "overlapping-family",
+          "slice": "synthbuster",
+          "fake_recall": 1.0,
+          "mean_fake_score": 0.9731408339738846,
+          "accuracy": 1.0,
+          "single_class": true
+        },
+        "stable_diffusion_1_4": {
+          "n_samples": 200,
+          "overlap_class": "overlapping-family",
+          "slice": "synthbuster",
+          "fake_recall": 1.0,
+          "mean_fake_score": 0.9752729198336602,
+          "accuracy": 1.0,
+          "single_class": true
+        },
+        "stable_diffusion_2": {
+          "n_samples": 200,
+          "overlap_class": "overlapping-family",
+          "slice": "synthbuster",
+          "fake_recall": 0.1,
+          "mean_fake_score": 0.1054663010600856,
+          "accuracy": 0.1,
+          "single_class": true
+        },
+        "stable_diffusion_3": {
+          "n_samples": 200,
+          "overlap_class": "overlapping-family",
+          "slice": "bonus",
+          "fake_recall": 0.0,
+          "mean_fake_score": 0.00114590977911616,
+          "accuracy": 0.0,
+          "single_class": true
+        },
+        "stable_diffusion_xl": {
+          "n_samples": 200,
+          "overlap_class": "overlapping-family",
+          "slice": "synthbuster",
+          "fake_recall": 0.09,
+          "mean_fake_score": 0.09528943911474308,
+          "accuracy": 0.09,
+          "single_class": true
+        }
+      },
+      "datasets": [
+        "synthbuster-hf"
+      ],
+      "roles": [
+        "external"
+      ],
+      "label_counts": {
+        "fake": 2600,
+        "real": 200
+      },
+      "slice_synthbuster": {
+        "n_samples": 1800,
+        "n_fake": 1800,
+        "n_real": 0,
+        "single_class": true,
+        "threshold": 0.5156,
+        "accuracy": 0.5905555555555555,
+        "precision": 1.0,
+        "recall": 0.5905555555555555,
+        "f1": 0.7425777156828501,
+        "fpr": null,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 737,
+          "tp": 1063
+        },
+        "mean_fake_score": 0.5777881999817395,
+        "roc_auc": null
+      },
+      "slice_bonus": {
+        "n_samples": 800,
+        "n_fake": 800,
+        "n_real": 0,
+        "single_class": true,
+        "threshold": 0.5156,
+        "accuracy": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": null,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 800,
+          "tp": 0
+        },
+        "mean_fake_score": 0.0032247458247519024,
+        "roc_auc": null
+      },
+      "slice_real": {
+        "n_samples": 200,
+        "n_fake": 0,
+        "n_real": 200,
+        "single_class": true,
+        "threshold": 0.5156,
+        "accuracy": 1.0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "fpr": 0.0,
+        "confusion_matrix": {
+          "tn": 200,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0
+        },
+        "mean_fake_score": 0.0014510555581188534,
+        "roc_auc": null
+      }
+    }
+  }
+}

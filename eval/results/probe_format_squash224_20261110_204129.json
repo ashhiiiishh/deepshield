@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-11-10T20:41:29+00:00",
+  "variant": "squash224",
+  "ok": false,
+  "probes": [
+    {
+      "name": "format_only",
+      "n_train": 24507,
+      "auc_val": 0.7745531763485712,
+      "auc_test_benchmark": 0.7703315930064834,
+      "max_abs_deviation_from_chance": 0.27455317634857124,
+      "tolerance": 0.1,
+      "near_chance": false,
+      "ok": false
+    },
+    {
+      "name": "source_geometry",
+      "n_train": 24507,
+      "auc_val": 0.9739781291282311,
+      "auc_test_benchmark": 0.9784415673274696,
+      "max_abs_deviation_from_chance": 0.47844156732746956,
+      "tolerance": 0.1,
+      "near_chance": false,
+      "ok": false
+    },
+    {
+      "name": "pixel_stats",
+      "n_train": 24507,
+      "auc_val": 0.7397573688334399,
+      "auc_test_benchmark": 0.741568863462771,
+      "max_abs_deviation_from_chance": 0.24156886346277096,
+      "tolerance": 0.1,
+      "near_chance": false,
+      "ok": false
+    }
+  ],
+  "interpretation": "format_only: file-container cues on the processed images. source_geometry: a property of the SOURCE data (real images are ImageNet-sized, generated ones are 512x512); it describes the dataset, not the preprocessing, and it is exactly what the preprocessing must hide from the pixels. pixel_stats: low-level statistics (sharpness, spectral tilt) that survive into the pixels; if these predict the label, a model can cheat on resampling history instead of on content."
+}

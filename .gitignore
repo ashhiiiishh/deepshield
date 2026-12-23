@@ -1,0 +1,25 @@
+# Runtime data (datasets, uploads, DB, logs, reports)
+data/
+# Model weights and ONNX files
+models/
+# Local secrets / environment
+.env
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+# OS/editor
+.DS_Store
+*.swp
+
+ctx.txt
+*.bak
+AGENTS.md
+PROGRESS.md
+.env.*
+*.db
+*.sqlite*
+*.log

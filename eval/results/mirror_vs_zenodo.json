@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-11-11T04:09:51+00:00",
+  "mirror_files": 2800,
+  "zenodo_files": 9000,
+  "shared_names": 1800,
+  "identical": 1800,
+  "differing": 0,
+  "differing_examples": [],
+  "only_in_mirror": [
+    "flux_1_dev/r001d260dt.png",
+    "flux_1_dev/r00869422t.png",
+    "flux_1_dev/r008ed083t.png",
+    "flux_1_dev/r01291f20t.png",
+    "flux_1_dev/r01474187t.png",
+    "flux_1_dev/r01c95f68t.png",
+    "flux_1_dev/r01cf60c7t.png",
+    "flux_1_dev/r01d0b83bt.png",
+    "flux_1_dev/r02189767t.png",
+    "flux_1_dev/r0225b88bt.png",
+    "flux_1_dev/r028896d3t.png",
+    "flux_1_dev/r0288b58ct.png",
+    "flux_1_dev/r02b7536at.png",
+    "flux_1_dev/r03193652t.png",
+    "flux_1_dev/r033bb79dt.png",
+    "flux_1_dev/r0356ea60t.png",
+    "flux_1_dev/r038422cft.png",
+    "flux_1_dev/r038922cbt.png",
+    "flux_1_dev/r04108c64t.png",
+    "flux_1_dev/r04172edct.png"
+  ],
+  "only_in_zenodo_count": 7200
+}

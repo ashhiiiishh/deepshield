@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-11-10T21:02:58+00:00",
+  "variant": "square224",
+  "detectors": {
+    "swin_umm": {
+      "repo_id": "umm-maybe/AI-image-detector",
+      "id2label": {
+        "0": "artificial",
+        "1": "human"
+      },
+      "declared_fake_index": 0,
+      "mean_score_known_real": 0.3384159207344055,
+      "mean_score_known_fake": 0.4326377511024475,
+      "empirical_auc_40_images": 0.585,
+      "empirical_fake_index": 0,
+      "separation_ok": true,
+      "index_agrees_with_empirics": true,
+      "variant_comparison": {
+        "letterbox": {
+          "auc": 0.6653312499999999,
+          "auc_inverted": 0.33466875,
+          "mean_score_real": 0.4467191994190216,
+          "mean_score_fake": 0.4852234721183777
+        },
+        "nativecrop": {
+          "auc": 0.55636875,
+          "auc_inverted": 0.44363125000000003,
+          "mean_score_real": 0.3672865927219391,
+          "mean_score_fake": 0.3919637203216553
+        },
+        "score_correlation_between_variants": 0.48496918158651087,
+        "conclusion": "NO SIGNAL (not a label flip): the inverted AUC equals 1-AUC, which is the signature of an uninformative model. A real flip would push the inverted AUC towards 1.0."
+      }
+    },
+    "swin_smogy": {
+      "repo_id": "Smogy/SMOGY-Ai-images-detector",
+      "id2label": {
+        "0": "artificial",
+        "1": "human"
+      },
+      "declared_fake_index": 0,
+      "mean_score_known_real": 0.7157233357429504,
+      "mean_score_known_fake": 0.8004645109176636,
+      "empirical_auc_40_images": 0.68625,
+      "empirical_fake_index": 0,
+      "separation_ok": true,
+      "index_agrees_with_empirics": true,
+      "variant_comparison": {
+        "letterbox": {
+          "auc": 0.77234375,
+          "auc_inverted": 0.22754374999999996,
+          "mean_score_real": 0.7628023624420166,
+          "mean_score_fake": 0.7908638119697571
+        },
+        "nativecrop": {
+          "auc": 0.7544125,
+          "auc_inverted": 0.245575,
+          "mean_score_real": 0.7566460371017456,
+          "mean_score_fake": 0.8420571684837341
+        },
+        "score_correlation_between_variants": 0.38560135472903395,
+        "conclusion": "WEAK SIGNAL, ordering changed between variants (correlation 0.39): the variant changes what the model reacts to, not the label mapping."
+      }
+    },
+    "siglip_ai_human": {
+      "repo_id": "Ateeqq/ai-vs-human-image-detector",
+      "id2label": {
+        "0": "ai",
+        "1": "hum"
+      },
+      "declared_fake_index": 0,
+      "mean_score_known_real": 0.11800867319107056,
+      "mean_score_known_fake": 0.2003900110721588,
+      "empirical_auc_40_images": 0.66,
+      "empirical_fake_index": 0,
+      "separation_ok": true,
+      "index_agrees_with_empirics": true,
+      "variant_comparison": {
+        "letterbox": {
+          "auc": 0.68034375,
+          "auc_inverted": 0.31965625,
+          "mean_score_real": 0.47341614961624146,
+          "mean_score_fake": 0.4889957308769226
+        },
+        "nativecrop": {
+          "auc": 0.49899375,
+          "auc_inverted": 0.5010062499999999,
+          "mean_score_real": 0.07420612871646881,
+          "mean_score_fake": 0.10002518445253372
+        },
+        "score_correlation_between_variants": 0.032218491198160094,
+        "conclusion": "NO SIGNAL (not a label flip): the inverted AUC equals 1-AUC, which is the signature of an uninformative model. A real flip would push the inverted AUC towards 1.0."
+      }
+    }
+  }
+}

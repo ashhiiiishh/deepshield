@@ -1,0 +1,48 @@
+{
+  "timestamp": "2026-11-10T21:22:59+00:00",
+  "variant": "square224",
+  "ok": false,
+  "probes": [
+    {
+      "name": "format_only",
+      "n_train": 24507,
+      "auc_val": 0.6162376649873007,
+      "auc_test_benchmark": 0.6232706461923427,
+      "max_abs_deviation_from_chance": 0.12327064619234274,
+      "tolerance": 0.1,
+      "near_chance": false,
+      "ok": false
+    },
+    {
+      "name": "source_format",
+      "n_train": 24507,
+      "auc_val": 1.0,
+      "auc_test_benchmark": 1.0,
+      "max_abs_deviation_from_chance": 0.5,
+      "tolerance": 0.1,
+      "near_chance": false,
+      "ok": false
+    },
+    {
+      "name": "source_geometry",
+      "n_train": 24507,
+      "auc_val": 0.9739781291282311,
+      "auc_test_benchmark": 0.9784415673274696,
+      "max_abs_deviation_from_chance": 0.47844156732746956,
+      "tolerance": 0.1,
+      "near_chance": false,
+      "ok": false
+    },
+    {
+      "name": "pixel_stats",
+      "n_train": 24507,
+      "auc_val": 0.741457376782355,
+      "auc_test_benchmark": 0.7416191323314004,
+      "max_abs_deviation_from_chance": 0.24161913233140042,
+      "tolerance": 0.1,
+      "near_chance": false,
+      "ok": false
+    }
+  ],
+  "interpretation": "format_only: container cues of the PROCESSED files (must be uniform across classes). source_format / source_geometry: properties of the SOURCE data (real images are ImageNet-sized JPEGs, generated ones are square powers of two) - they describe the dataset, never reach the model, and are exactly what the preprocessing has to hide from the pixels. pixel_stats: low-level statistics (sharpness, spectral tilt) that do survive into the pixels; a value above 0.6 means part of the benchmark signal is texture sharpness rather than provenance."
+}
